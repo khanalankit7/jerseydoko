@@ -1,0 +1,22 @@
+"Not Found" = Apache is not serving this folder yet.
+
+1) Double-click: COPY-TO-XAMPP.bat
+   (Copies this project to C:\xampp\htdocs\jerseystore)
+
+2) XAMPP Control Panel: Start "Apache"
+
+3) Open in browser (folder name has no hyphen):
+   http://localhost/jerseystore/index.php
+
+Other pages (same base path):
+   http://localhost/jerseystore/cart.php
+   http://localhost/jerseystore/admin/login.php
+   http://localhost/jerseystore/check-store.php
+
+Admin dashboard (after login):
+   http://localhost/jerseystore/admin/dashboard.php
+   http://localhost/jerseystore/admin/login.php
+   pass - ankit512 or admin 123
+
+
+If you skip the copy and only open files from Desktop/OneDrive, localhost will NOT find them.
